@@ -1,0 +1,9 @@
+{
+  "name": "liz-skills",
+  "version": "0.1.0",
+  "description": "A curated set of agent skills that check their claims against the repo and GitHub: chat checkpoints, agent rules, repo status, project maps, PR descriptions, issues, doc drift, and skill cost.",
+  "author": { "name": "Liz Stanley", "url": "https://github.com/lizmstanley" },
+  "homepage": "https://github.com/lizmstanley/liz-skills",
+  "repository": "https://github.com/lizmstanley/liz-skills",
+  "license": "CC-BY-NC-4.0 AND PolyForm-Noncommercial-1.0.0"
+}

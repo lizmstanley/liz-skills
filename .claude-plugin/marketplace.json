@@ -1,0 +1,12 @@
+{
+  "name": "liz-skills",
+  "owner": { "name": "Liz Stanley", "url": "https://github.com/lizmstanley" },
+  "description": "Liz Stanley's curated agent skills.",
+  "plugins": [
+    {
+      "name": "liz-skills",
+      "source": "./",
+      "description": "A curated set of agent skills that check their claims against the repo and GitHub."
+    }
+  ]
+}
